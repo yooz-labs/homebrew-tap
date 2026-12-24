@@ -1,22 +1,22 @@
 class Remi < Formula
   desc "Remote monitor for Claude Code CLI sessions"
   homepage "https://github.com/yooz-labs/remi"
-  version "0.9.7"
+  version "0.9.8"
   license "Apache-2.0"
 
   on_macos do
     depends_on arch: :arm64
-    url "https://registry.npmjs.org/@yooz-labs/remi-darwin-arm64/-/remi-darwin-arm64-0.9.7.tgz"
-    sha256 "f05ba61bf74379506403c388abd862c6f46d141413007459a8654eac94001740"
+    url "https://registry.npmjs.org/@yooz-labs/remi-darwin-arm64/-/remi-darwin-arm64-0.9.8.tgz"
+    sha256 "6609f85c5d8cb1d07c7ddbdbde5ab674299778c7e5137877b61c458a5c8df32c"
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://registry.npmjs.org/@yooz-labs/remi-linux-arm64/-/remi-linux-arm64-0.9.7.tgz"
-      sha256 "2ad3a41f909df1bd63d5208e8d55eb90413d6e44ce00c50884cb7ea818d93ec1"
+      url "https://registry.npmjs.org/@yooz-labs/remi-linux-arm64/-/remi-linux-arm64-0.9.8.tgz"
+      sha256 "af63ec96fccbe885cf6e31bb61cf40f597d63d0cd9a90d1348b6ff06f9f5fd68"
     else
-      url "https://registry.npmjs.org/@yooz-labs/remi-linux-x64/-/remi-linux-x64-0.9.7.tgz"
-      sha256 "dc845916c016941cc98e6fd3eb285c6467eb1180bfc20a34c171f2375cf6ffe6"
+      url "https://registry.npmjs.org/@yooz-labs/remi-linux-x64/-/remi-linux-x64-0.9.8.tgz"
+      sha256 "ba92cbc17fefe8d868d00b69454c2bcc4ecb6d82f99d12420c3e17bd88192044"
     end
   end
 
