@@ -19,6 +19,16 @@ brew install remi
 
 More formulae are added as Yooz packages ship distributable binaries. Open an issue if you'd like a Yooz tool packaged here.
 
+## Available casks
+
+| Cask | Description |
+|------|-------------|
+| `transit` | GPU-accelerated Ubuntu desktop virtual machines on Apple silicon Macs |
+
+Install Transit with `brew install --cask yooz-labs/tap/transit`.
+It is the Direct edition, notarized by Apple and distributed outside the Mac App Store.
+It requires an Apple silicon Mac running macOS 26 or later.
+
 ## Update
 
 ```bash
@@ -26,12 +36,18 @@ brew update
 brew upgrade remi
 ```
 
+Transit updates itself from inside the app with Sparkle, so you do not need to run a Homebrew upgrade for it.
+
 ## Uninstall
 
 ```bash
 brew uninstall remi
 brew untap yooz-labs/tap
 ```
+
+To remove Transit, run `brew uninstall --cask transit`.
+This removes the app but keeps your virtual machines and disk images.
+The cask never deletes `~/Library/Containers/live.yooz.transit` or `~/Library/Application Support/live.yooz.transit`.
 
 ## Reporting issues
 
